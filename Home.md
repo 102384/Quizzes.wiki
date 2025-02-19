@@ -3,7 +3,7 @@
 
 ***
 [[Readers|https://github.com/102384/Quizzes/wiki/Info-links]]
-[[info|]]
+[[info|https://github.com/102384/Quizzes/wiki/Informatie]]
 
 ***
 
