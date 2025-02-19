@@ -1,5 +1,5 @@
-#Dit is alle info voor de opdracht Quizzes voor proces en beroeps#
-# deee
+# Dit is alle info voor de opdracht Quizzes voor proces en beroeps#
+
 
 
 ***
