@@ -2,7 +2,7 @@
 
 
 ***
-[[
+[[Readers|https://github.com/102384/Quizzes/wiki/Info-links]]
 
 ***
 
